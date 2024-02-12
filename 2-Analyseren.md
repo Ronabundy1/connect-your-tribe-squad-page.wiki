@@ -4,7 +4,17 @@ Analyseren 12-2-2024
 
 De bedoeling van deze leertaak is om een squadpage te ontwerpen met behulp van json en API.
 
-Aanpak: ( in progress)
+6 Schetsen maken voor je ontwerp om je idee uit te werken
+Week 1 ieder van onze maak een ontwerp het beste ontwerp wordt na de vakantie de eind squadpage.
+Werk je schets in figma of illustrator
+
+Teamleden:
+Hadil/Misah
+
+
+Aanpak:( in progress)
+
+Exact/anbique
 
 
 Defenition of done 👍 
