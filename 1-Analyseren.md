@@ -17,6 +17,9 @@ Vrijdag 16-2-2024 bespreken we elkaars squadpages die we ontworpen hebben, we ki
 
 
 **Exact/anbique**
+Woonplaats
+geboorte datum/leeftijd
+ID
 
 
 
