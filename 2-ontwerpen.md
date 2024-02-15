@@ -1,19 +1,19 @@
-Ik heb online bekeken naar ontwerpen die mij naar een idee toe kunnen brengen dit heeft geholpen alleen ben ben toegaan voor een simpele ontwerp
+# Squadpagina Ontwerp - Leertaak
 
+## Inspiratie
 
-<img width="376" alt="Schermafbeelding 2024-02-14 121009 inspiratie" src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/ed6a3169-e38b-4e32-829d-ba6f705b0954">
+Ik heb online gekeken naar ontwerpen die mij hebben geïnspireerd bij het maken van een simpel maar effectief ontwerp voor onze squadpagina.
 
-Op school hebben we gewerkt bij het maken van 6 verschillende schetsen die laten zien hoe je een squadpage eruit kan zien.
+![Inspiratie](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/ed6a3169-e38b-4e32-829d-ba6f705b0954)
 
-![990636d5-8405-42d8-bcf9-2dd941f1f5d3](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/bf12e57c-68ba-4fbf-a3e3-65c3053ee708)
+## Schetsen
 
+Op school hebben we gewerkt aan het maken van 6 verschillende schetsen die laten zien hoe een squadpagina eruit kan zien. Deze schetsen hebben me geholpen bij het ontwikkelen van ons uiteindelijke ontwerp.
 
-Mobile Version die ik gebouwdt heb op figma:
+![Schetsen](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/bf12e57c-68ba-4fbf-a3e3-65c3053ee708)
 
+## Mobiele Versie
 
+Hier is een voorbeeld van de mobiele versie die ik heb gebouwd in Figma. Dit geeft een idee van hoe de squadpagina eruit zal zien op mobiele apparaten.
 
-
-<img width="166" alt="Mobile version figma" src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/0d6275cc-1f48-4d0e-bbde-6400be2f92cf">
-
-
-
+![Mobile version figma](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/0d6275cc-1f48-4d0e-bbde-6400be2f92cf)
