@@ -5,16 +5,19 @@ Analyseren 12-2-2024
 De bedoeling van deze leertaak is om een squadpage te ontwerpen met behulp van json en API.
 
 6 Schetsen maken voor je ontwerp om je idee uit te werken
-Week 1 ieder van onze maak een ontwerp het beste ontwerp wordt na de vakantie de eind squadpage.
+Week 1 ieder van onze maak een ontwerp het beste ontwerp wordt na de vakantie de eind squadpage versie.
 Werk je schets in figma of illustrator
 
-Teamleden:
+**Teamleden:**
 Hadil/Misah
 
 
-Aanpak:( in progress)
+Aanpak:in de 2 week van de sprint maakt ieder van ons een eigen versie van een squadpage ontwerpt met behulp van json and Api
+Vrijdag 16-2-2024 bespreken we elkaars squadpages die we ontworpen hebben, we kiezen de beste ontwerp en werken in de 3 week na de vakantie alles uit dat ontwerp
 
-Exact/anbique
+
+**Exact/anbique**
+
 
 
 Defenition of done 👍 
