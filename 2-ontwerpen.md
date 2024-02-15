@@ -12,6 +12,10 @@ Op school hebben we gewerkt aan het maken van 6 verschillende schetsen die laten
 
 ![Schetsen](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/bf12e57c-68ba-4fbf-a3e3-65c3053ee708)
 
+## styleguide
+
+<img width="503" alt="Schermafbeelding 2024-02-15 222623" src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/9cc5586e-dd06-4f41-9cb3-eddc724123dc">
+
 ## Mobiele Versie
 
 Hier is een voorbeeld van de mobiele versie die ik heb gebouwd in Figma. Dit geeft een idee van hoe de squadpagina eruit zal zien op mobiele apparaten.
