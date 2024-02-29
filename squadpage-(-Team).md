@@ -27,7 +27,8 @@ Profiel met Like button:
 
 Op dinsdag heb ik verder gewerkt aan ons project, specifiek aan een versie of the respositorie van de Misah.daar probeerde ik het op mijn eigen branch te bouwen tot woensdags
 
-Ik heb menuknoppen toegevoegd aan de zijbalk om de navigatie te verbeteren en gebruikers gemakkelijk toegang te bieden tot belangrijke functies van de applicatie.
+Ik heb menuknoppen toegevoegd aan de zijbalk
+
 
 ## Woensdag, 28 februari
 
