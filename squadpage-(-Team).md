@@ -40,5 +40,8 @@ Verder hebben we nog een planning/taakverdeling gemaakt wat er op vrijdag willen
 
 <img width="499" alt="Taakverdeling deze week " src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/bd171f0b-293a-43d2-b262-806bbe3fd9d4">
 
+## Donderdag, 29 februari
+
+
 
 
