@@ -28,3 +28,16 @@ Profiel met Like button:
 Op dinsdag heb ik verder gewerkt aan ons project, specifiek aan een versie of the respositorie van de Misah.daar probeerde ik het op mijn eigen branch te bouwen tot woensdags
 
 Ik heb menuknoppen toegevoegd aan de zijbalk om de navigatie te verbeteren en gebruikers gemakkelijk toegang te bieden tot belangrijke functies van de applicatie.
+
+## Woensdag, 28 februari
+
+We hebben het gemaakte werkt van elkaar bekeken 
+
+Verder hebben we nog een planning/taakverdeling gemaakt wat er op vrijdag willen leveren
+
+**Taakverdeling**
+
+<img width="499" alt="Taakverdeling deze week " src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/bd171f0b-293a-43d2-b262-806bbe3fd9d4">
+
+
+
