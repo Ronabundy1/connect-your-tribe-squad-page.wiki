@@ -7,7 +7,7 @@ Op maandag zijn we gestart met ons project met het bepalen van 1 versie. Samen m
 
 - **1 ontwerp maken:** we hebben alle onze versie met elkaar vergelijkt en zijn tot 1 versie gekomen
 
-- **idee:** We zijn gekomen om tot een like button en een mogelijkheid te kunnen commiceren via email
+- **idee:** We zijn gekomen om tot een like button en een mogelijkheid te kunnen comminiceren via email
 
 Breakdown schetsen die we hebbben bedacht:
 
@@ -56,3 +56,7 @@ Specifieke actie die de gebruiker kan uitvoeren: Ze kunnen op een kleuroptie kli
 Verwacht resultaat: De achtergrondkleur van de pagina verandert naar de geselecteerde kleur, waardoor de pagina er anders uitziet zoals ze willen.
 
 
+<img width="641" alt="code background change" src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/f79906b7-c7c9-4f52-be95-89bd5582a59e">
+
+
+<img width="541" alt="js interactie" src="https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/52f170f5-fa5d-4230-a05a-c1dd492b1041">
