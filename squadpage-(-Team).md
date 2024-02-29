@@ -2,7 +2,7 @@
 
 ## Maandag, 26 februari
 
-Op maandag zijn we gestart met ons project over gebruikers gegenereerde inhoud. Samen met het team hebben we de volgende stappen genomen:
+Op maandag zijn we gestart met ons project met het bepalen van 1 versie. Samen met het team hebben we de volgende stappen genomen:
 
 
 - **1 ontwerp maken:** we hebben alle onze versie met elkaar vergelijkt en zijn tot 1 versie gekomen
