@@ -42,6 +42,17 @@ Verder hebben we nog een planning/taakverdeling gemaakt wat er op vrijdag willen
 
 ## Donderdag, 29 februari
 
+Dit is een user story waarmee ik heb bedacht voor de gebruiker:
 
+**Als een gebruiker van de website wil ik de achtergrondkleur kunnen wijzigen door op een kleuroptie te klikken, zodat ik de uitstraling van de pagina kan aanpassen aan mijn voorkeur.**
+
+De acties zijn dat op een kleuroptie klikken
+en het resultaat bevat dat de de achtergrondkleur van de pagina veranderd
+
+Waarom het belangrijk voor hen is: Dit stelt hen in staat om de pagina aan te passen aan hun eigen smaak en voorkeuren, waardoor de ervaring op de website prettiger wordt.
+
+Specifieke actie die de gebruiker kan uitvoeren: Ze kunnen op een kleuroptie klikken die wordt weergegeven
+
+Verwacht resultaat: De achtergrondkleur van de pagina verandert naar de geselecteerde kleur, waardoor de pagina er anders uitziet zoals ze willen.
 
 
