@@ -35,10 +35,11 @@ Controleren of alle functies op de squadpage website goed werken en of de inhoud
 * Resultaten (Vrijdag):
 * Inhoud en weergave is correct weergeven ( werkt)
 * Navigatie ( werkt niet 
-* achtergrond kleur wijzigen ( Werkt) ( niet gemerged)
+* achtergrond kleur wijzigen ( Werkt) ( niet gemerged) in the eindontwerp
 * Concept is goed ( werkt)
 * Filter werkt niet (werkt niet)
 
+Mijn  1 versie squadpage
 https://rich-blue-barracuda-coat.cyclic.app/
 
 
