@@ -33,4 +33,12 @@ Controleren of alle functies op de squadpage website goed werken en of de inhoud
 ---
 
 Resultaten (Vrijdag):
+Inhoud en weergave is correct weergeven ( werkt)
+Navigatie ( werkt niet 
+achtergrond kleur wijzigen ( Werkt) ( niet gemerged)
+Concept is goed ( werkt)
+Filter werkt niet (werkt niet)
+
+
+
 
