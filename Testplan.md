@@ -39,6 +39,6 @@ Controleren of alle functies op de squadpage website goed werken en of de inhoud
 * Concept is goed ( werkt)
 * Filter werkt niet (werkt niet)
 
-
+https://rich-blue-barracuda-coat.cyclic.app/
 
 
