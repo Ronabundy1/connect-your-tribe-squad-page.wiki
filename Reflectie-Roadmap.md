@@ -14,7 +14,7 @@ De communicatie ging goed, iedereen luisterde naar elkaar. iedereen comminiceert
 
 **Wat kan beter?**
 
-Strenger zijn tegen elkaar. Als iets niet werkt, vragen stellen aan docenten
+Strenger zijn tegen elkaar. Als iets niet werkt, vragen stellen aan docenten voor hulp
 
 **Hebben we de doelen bereikt?**
 
