@@ -1,6 +1,6 @@
 # Roadmap
 
-mijn roadweg beschrijf simpel uitgelegd wat ik iedere week heb gedaan en welke stappen ik heb genomen mijn project vlot te kunnen maken.
+mijn roadweg beschrijf simpel uitgelegd wat ik persoonlijk iedere week heb gedaan in dit project om onze squadpage te kunnen bouwen.
 
 ![044a1ff0-a624-4825-aab1-83b2b00dea41](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/aaf0dcca-3108-4614-8f8e-5a0d9f2bcd39)
 
