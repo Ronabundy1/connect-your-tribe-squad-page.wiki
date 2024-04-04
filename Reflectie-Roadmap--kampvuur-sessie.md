@@ -25,4 +25,4 @@ Ja, we hebben een squadpage ontworpen en gebrouwd met Node en data uit de Whois 
 
 **Wat zouden we volgende keer beter willen doen?**
 
-Meer om feedback vragen aan docenten
+Meer om feedback vragen aan docenten werken met node was voor ons allemaal wat nieuws als we eerder om hulp hadden gevraagd hadden we een makkelijker ervaring kunnen krijgen.
