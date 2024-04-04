@@ -2,7 +2,7 @@
 
 ![Image](https://github.com/Ronabundy1/connect-your-tribe-squad-page/assets/118179932/ea36c3b4-099f-4c64-9534-c9afca92e10c)
 
-**Reflectie**
+**kampvuursessie**
 
 **Hoe ging de samenwerking?**
 
